@@ -1,0 +1,95 @@
+/* Custom Styles */
+.navbar {
+    background-color: #1e3a8a;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.hero-section {
+    background: linear-gradient(rgba(30, 58, 138, 0.9), rgba(30, 58, 138, 0.9)), 
+                url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    color: white;
+    padding: 6rem 1.5rem;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 1.875rem;
+    font-weight: 700;
+    border-bottom: 4px solid #2563eb;
+    display: inline-block;
+    padding-bottom: 0.5rem;
+}
+
+.about-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.product-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 0.75rem;
+    transition: all 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+}
+
+.price-tag {
+    color: #1e40af;
+    font-weight: 700;
+}
+
+.input-field {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.5rem;
+    outline: none;
+}
+
+.input-field:focus {
+    border-color: #2563eb;
+    ring: 2px #2563eb;
+}
+
+.btn-submit {
+    width: 100%;
+    background-color: #2563eb;
+    color: white;
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    font-weight: 700;
+    transition: background 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #1d4ed8;
+}
+
+.pay-method {
+    background: white;
+    color: #1e3a8a;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    width: 120px;
+}
+
+.pay-method i {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
